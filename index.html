@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kartikeya Narang | Curated Styles</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="brand-container">
+            <h1 class="brand-logo">KN</h1>
+            <div class="search-bar-wrapper">
+                <input type="search" id="productSearch" placeholder="Find your style...">
+            </div>
+        </div>
+
+        <button class="mobile-toggle" aria-label="Toggle Menu"><span></span></button>
+        
+        <nav class="user-actions" id="primaryNav">
+            <a href="#" class="icon-link" aria-label="Shopping Cart">🛒</a>
+            <a href="#" class="icon-link" aria-label="User Profile">👤</a>
+            <button class="btn-auth">Member Login</button>
+        </nav>
+    </header>
+
+    <section class="promo-banner">
+        <div class="banner-mask"></div>
+        <div class="promo-inner">
+            <h2 class="display-text">Seasonal Refresh</h2>
+            <p class="promo-subtext">Discover the solstice collection. Enjoy half-off select items for a limited time.</p>
+            <a href="#collection" class="btn-primary">Explore Collection</a>
+        </div>
+    </section>
+
+    <aside class="ticker-bar">
+        <p class="ticker-text"><strong>Priority Access:</strong> Use code KN20 for an extra 20% discount</p>
+        <div class="timer-box" id="saleClock">
+            <span class="unit" id="hrs">02</span>
+            <span class="sep">:</span>
+            <span class="unit" id="mins">15</span>
+            <span class="sep">:</span>
+            <span class="unit" id="secs">42</span>
+        </div>
+    </aside>
+
+    <main class="content-wrapper">
+        <article class="gallery-core" id="collection">
+            
+            <nav class="genre-grid">
+                <figure class="genre-item">
+                    <img src="https://plus.unsplash.com/premium_photo-1664202526047-405824c633e7?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Masculine Fashion">
+                    <figcaption>Gentlemen</figcaption>
+                </figure>
+                <figure class="genre-item">
+                    <img src="https://plus.unsplash.com/premium_photo-1664202526828-6f18286508d2?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Feminine Fashion">
+                    <figcaption>Ladies</figcaption>
+                </figure>
+                <figure class="genre-item">
+                    <img src="https://images.unsplash.com/photo-1707858127144-69b147b28b94?q=80&w=1146&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Jewelry and Bags">
+                    <figcaption>Accents</figcaption>
+                </figure>
+            </nav>
+
+            <section class="item-showcase">
+                <div class="card-unit">
+                    <img src="https://images.unsplash.com/photo-1540221652346-e5dd6b50f3e7?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Denim Jacket">
+                    <h4>Rugged Denim Outerwear</h4>
+                    <span class="price">$79.99</span>
+                    <button class="btn-add">Reserve</button>
+                </div>
+                <div class="card-unit">
+                    <img src="https://plus.unsplash.com/premium_photo-1664372599811-ae6a8b84a4c7?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Sneakers">
+                    <h4>Urban Leather Sneakers</h4>
+                    <span class="price">$59.99</span>
+                    <button class="btn-add">Reserve</button>
+                </div>
+                </section>
+
+            <section class="feedback-area">
+                <h3 class="section-heading">Voice of the Community</h3>
+                <div class="reviews-container">
+                    <blockquote>
+                        <p>"Exceptional craftsmanship. The delivery was seamless."</p>
+                        <cite>— Eleanor V.</cite>
+                    </blockquote>
+                    <blockquote>
+                        <p>"Found pieces here that I couldn't find anywhere else."</p>
+                        <cite>— Marcus T.</cite>
+                    </blockquote>
+                </div>
+            </section>
+        </article>
+
+        <aside class="preference-sidebar">
+            <div class="filter-box">
+                <h5>Refine By</h5>
+                <details open>
+                    <summary>Department</summary>
+                    <ul>
+                        <li><input type="checkbox" id="m"> <label for="m">Men</label></li>
+                        <li><input type="checkbox" id="w"> <label for="w">Women</label></li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Price Range</summary>
+                    <ul>
+                        <li><input type="checkbox" id="p1"> <label for="p1">Economy</label></li>
+                        <li><input type="checkbox" id="p2"> <label for="p2">Luxury</label></li>
+                    </ul>
+                </details>
+            </div>
+
+            <div class="sub-portal">
+                <h6>Join the Inner Circle</h6>
+                <form id="inviteForm">
+                    <input type="email" placeholder="Email address" required>
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="base-footer">
+        <div class="footer-grid">
+            <div class="footer-link-group">
+                <h6>Support</h6>
+                <a href="#">Shipping FAQ</a>
+                <a href="#">Returns & Exchanges</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="footer-link-group">
+                <h6>Legal</h6>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+            <div class="footer-social">
+                <h6>Connect</h6>
+                <div class="social-icons">
+                    <a href="#">IG</a> <a href="#">FB</a> <a href="#">TW</a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright-notice">
+            &copy; 2025 KN Boutique. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
